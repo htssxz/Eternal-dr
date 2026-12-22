@@ -1,0 +1,5 @@
+{
+  "ult_charge": {
+    "sounds": [ { "name": "eternaldream:ult_charge", "stream": true } ]
+  }
+}

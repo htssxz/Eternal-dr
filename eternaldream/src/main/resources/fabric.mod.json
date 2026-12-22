@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "eternaldream",
+  "version": "${version}",
+  "name": "Eternal Dream",
+  "description": "Golpes de anime: esfera fundida, cutscene, mira gigante e cratera.",
+  "authors": ["Você"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.eternaldream.EternalDreamMod"],
+    "client": ["com.eternaldream.client.EternalDreamClient"]
+  },
+  "mixins": [
+    { "config": "eternaldream.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  },
+  "suggests": { "epicfight": "*" }
+}
